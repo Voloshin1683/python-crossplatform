@@ -1,0 +1,7 @@
+services:
+  voloshin_a:
+    build: .
+    container_name: Voloshin_A
+    tty: true
+    volumes:
+      - .:/voloshin_a
